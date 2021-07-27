@@ -2,11 +2,11 @@ Sportify is a forum for sports lovers to give and receive betting advice on upco
 
 MVPs:
 
-*Bets
-*Reviews
-*Ratings
-*Search
-*BONUS: Live Scores
+* Bets
+* Reviews
+* Ratings
+* Search
+* BONUS: Live Scores
 
 # 1. New account creation, log in, log out, and guest/demo login - Home Page
 * Users can sign up, log in, and log out.
