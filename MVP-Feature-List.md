@@ -1,18 +1,36 @@
+Sportify is a forum for sports lovers to give and receive betting advice on upcoming games. 
+
+MVPs:
+
+Bets
+Reviews / Ratings
+Search
+Live Scores
+BONUS: Animation
+
 # 1. New account creation, log in, log out, and guest/demo login - Home Page
 * Users can sign up, log in, and log out.
-* During sign up - ask something like -"What would you like to accomplish today?" to generate a first task. (interests maybe)
 * Users can use a demo login to try the site.
-* Cannot access any features without logging in first.
-* Logged in user are directed to their "Today's todos" page.
-* Logged out users are directed to a sign in/sign up/create new - Home Page
+* Users don't have access to certain site features without logging in.
+* Logged in user are directed to the page displaying bets and reviews from other users.
+* Logged out users are directed to a splash page.
 
 # 2. Hosting on Heroku
 
-# 3. Tasks
-* Logged in users can post todos
-* Logged in users can edit and delete their todos
-* Logged in users can view their todos, daily, for tomorrow, and for the week.
+# 3. Bets
+* Logged in users can create new bets for others to review/comment on.
+* Logged in users can edit and delete their bets.
 
-# 4. Lists
-* Logged in users can categorize their todos by list and/or tag
-* Logged in users can sort todos by tag/list
+# 4. Reviews / Ratings
+* Logged in users can create reviews on any bets available to them. 
+* Logged in users can read any reviews they have created or have been created for their own bets.
+* Logged in users can edit and delete their reviews.
+
+# 4. Search
+* Logged in users can search for a specific bet/game by name.
+
+# 5. Live Scores
+* Logged in users can view live scores pulled from an API
+
+# 6. Animation
+* Logged in users have access to additional animations such as a budget tracker or betting calculator. 
