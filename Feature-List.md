@@ -1,1 +1,1 @@
-Welcome to the Sportify wiki!
+List of features needed for the minimum viable product, MVP
