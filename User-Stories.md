@@ -53,14 +53,14 @@ So that I don't have to re-enter things that were correct.:
 
 # Reviews 
 ## Create Review
-* As a logged in user, I want to be able to create a review / rating on any bets available to me.
+* As a logged in user, I want to be able to create a review on any bets available to me.
   * When I'm on the /bets/:id page:
-  * I can add a comment in the input box so I can review / rate that bet.  
+  * I can add a comment in the input box so I can review that bet.  
 
 ## View Reviews
 * As a logged in user, I want to be able to view all reviews.
 * When I'm on the /bets/:id page:
-    * I can view my reviews / ratings along with all reviews left by others for that bet. 
+    * I can view my reviews along with all reviews left by others for that bet. 
 
 ## Update Reviews
 * As a logged in user, I want to be able to update any comments/reviews I left on a bet.
