@@ -3,10 +3,10 @@ Sportify is a forum for sports lovers to give and receive betting advice on upco
 MVPs:
 
 Bets
-Reviews / Ratings
+Reviews
+Ratings
 Search
-Live Scores
-BONUS: Animation
+BONUS: Live Scores
 
 # 1. New account creation, log in, log out, and guest/demo login - Home Page
 * Users can sign up, log in, and log out.
@@ -21,16 +21,18 @@ BONUS: Animation
 * Logged in users can create new bets for others to review/comment on.
 * Logged in users can edit and delete their bets.
 
-# 4. Reviews / Ratings
+# 4. Reviews
 * Logged in users can create reviews on any bets available to them. 
 * Logged in users can read any reviews they have created or have been created for their own bets.
 * Logged in users can edit and delete their reviews.
 
-# 4. Search
+# 5. Ratings
+* Logged in users can create ratings on any bets available. 
+* Logged in users can read any cumulative ratings they have created or have been created for their own bets.
+* Logged in users can edit and delete their ratings.
+
+# 5. Search
 * Logged in users can search for a specific bet/game by name.
 
-# 5. Live Scores
+# 6. Live Scores
 * Logged in users can view live scores pulled from an API
-
-# 6. Animation
-* Logged in users have access to additional animations such as a budget tracker or betting calculator. 
