@@ -3,7 +3,7 @@ Sportify is a forum for sports lovers to give and receive betting advice on upco
 MVPs:
 
 * Bets
-* Reviews / Ratings
+* Reviews
 * Search
 * BONUS: Live Scores
 
@@ -20,10 +20,10 @@ MVPs:
 * Logged in users can create new bets for others to review/comment on.
 * Logged in users can edit and delete their bets.
 
-# 4. Reviews / Ratings
-* Logged in users can create reviews / ratings on any bets available to them. 
-* Logged in users can read any reviews / ratings they have created or have been created for their own bets.
-* Logged in users can edit and delete their reviews / ratings.
+# 4. Reviews
+* Logged in users can create reviews on any bets available to them. 
+* Logged in users can read any reviews they have created or have been created for their own bets.
+* Logged in users can edit and delete their reviews.
 
 # 5. Search
 * Logged in users can search for a specific bet/game by name.
