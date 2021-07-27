@@ -53,14 +53,14 @@ So that I don't have to re-enter things that were correct.:
 
 # Reviews 
 ## Create Review
-* As a logged in user, I want to be able to create a review on any bets available to me.
+* As a logged in user, I want to be able to create a review / rating on any bets available to me.
   * When I'm on the /bets/:id page:
-  * I can add a comment in the input box so I can review that bet.  
+  * I can add a comment in the input box so I can review / rate that bet.  
 
 ## View Reviews
 * As a logged in user, I want to be able to view all reviews.
 * When I'm on the /bets/:id page:
-    * I can view my reviews along with all reviews left by others for that bet. 
+    * I can view my reviews / ratings along with all reviews left by others for that bet. 
 
 ## Update Reviews
 * As a logged in user, I want to be able to update any comments/reviews I left on a bet.
@@ -71,27 +71,6 @@ So that I don't have to re-enter things that were correct.:
 * As a logged in user, I want to be able to delete a review.
   * When I'm on the /bets/:id page:
   * I can click the "Delete Review" button, so I can dynamically delete my own bets.
-
-# Ratings 
-## Create Rating
-* As a logged in user, I want to be able to create a rating on any bets available to me.
-  * When I'm on the /bets/:id page:
-  * I can add a rating for a specific bet.  
-
-## View Ratings
-* As a logged in user, I want to be able to view a cumulative score/rating for any bets.
-* When I'm on the /bets OR /bets/:id page:
-    * I can view a cumulative score/rating for any bet. 
-
-## Update Ratings
-* As a logged in user, I want to be able to update any rating I left on a bet.
-* When I'm on the /bets/:id page:
-  *I can click the "Edit" button next to my comments so I can update the rating.  
-
-## Delete Ratings
-* As a logged in user, I want to be able to delete a rating.
-  * When I'm on the /bets/:id page:
-  * I can click the "Delete Rating" button, so I can dynamically delete my own rating.
 
 # Search
 ## Read
