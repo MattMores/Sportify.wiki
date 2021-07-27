@@ -1,4 +1,4 @@
-# Sign up
+## Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the /signup page:
   * I would like to be able to input my email, first name, last name and password into a user friendly form.
@@ -57,7 +57,7 @@
   * I can click "delete" on a task, a list, or a tags
   * So I can clear unwanted tasks or remove lists, tags, and tasks that are no longer needed.
 
-# Search
+## Search
 * As a logged in or logged out user, I want to be able to search keywords, lists, or tags to find todos/tasks or people
   * I can enter input into a easy to find search field from any page and search all tasks/todos
   * So I can find particular todos/tasks or view the tasks of my friends and strangers.
