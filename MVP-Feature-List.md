@@ -5,7 +5,8 @@ MVPs:
 * Bets
 * Reviews
 * Search
-* BONUS: Live Scores
+* Spotify Auth
+* Stretch Goal: Live Scores
 
 # 1. New account creation, log in, log out, and guest/demo login - Home Page
 * Users can sign up, log in, and log out.
@@ -27,6 +28,9 @@ MVPs:
 
 # 5. Search
 * Logged in users can search for a specific bet/game by name.
+
+# 5. Spotify Auth
+* Allow users to authenticate Spotify so they can view their profile images on the homepage. 
 
 # 6. Live Scores
 * Logged in users can view live scores pulled from an API
